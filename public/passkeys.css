@@ -1,0 +1,11 @@
+#private { margin: 2rem 0; padding: clamp(1.25rem, 4vw, 2.5rem); border: 2px solid #675a91; border-radius: 1.5rem; background: #f4f0ff; }
+#private [hidden] { display: none; }
+#private p { max-width: 65ch; }
+#private .private-controls { display: flex; flex-wrap: wrap; align-items: baseline; gap: .65rem; margin: 1rem 0; }
+#private input { font: inherit; max-width: 100%; padding: .5rem .7rem; border: 1px solid #675a91; border-radius: .5rem; }
+#private button { cursor: pointer; }
+#private button:disabled { cursor: default; opacity: .65; }
+#private li { margin: .5rem 0; }
+#private li button { margin-inline-start: .7rem; }
+#private [role="status"] { font-weight: 650; color: #4c387a; }
+#private #notes { display: grid; gap: .75rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }

@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="ko">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="박동희의 자기소개. 게임과 최신 정보, AI 게임 개발에 관심을 갖고 게임 업계의 데이터 분석 직무를 목표로 합니다."><title>안녕하세요! 박동희를 소개합니다</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="박동희의 자기소개. 게임과 최신 정보, AI 게임 개발에 관심을 갖고 게임 업계의 데이터 분석 직무를 목표로 합니다."><title>안녕하세요! 박동희를 소개합니다</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"><script src="app.js" defer></script><link rel="stylesheet" href="passkeys.css"><script type="module" src="passkeys.js"></script></head>
 <body>
 <a class="skip" href="#main">본문으로 이동</a>
-<header><a class="brand" href="#main">동희의 소개 노트<span>반가워요, 만나서!</span></a><nav aria-label="페이지 탐색"><a href="#stories">나의 이야기</a><a href="#goals">앞으로의 목표</a></nav></header>
+<header><a class="brand" href="#main">동희의 소개 노트<span>반가워요, 만나서!</span></a><nav aria-label="페이지 탐색"><a href="#stories">나의 이야기</a><a href="#goals">앞으로의 목표</a><a href="#private">비공개 영역</a></nav></header>
 <main id="main">
 <section class="hero" aria-labelledby="title"><div class="bunting" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div class="cloud cloud-one" aria-hidden="true"></div><div class="cloud cloud-two" aria-hidden="true"></div><div class="sun" aria-hidden="true">☼</div><div class="flower" aria-hidden="true">✿<span>♧</span></div><div class="pencil" aria-hidden="true"></div><div><p class="eyebrow">안녕하세요!</p><h1 id="title">박동희를<br><em>소개합니다</em></h1><p class="intro">게임을 즐기고, 새로운 정보를 찾아보는 사람.<br>AI로 게임을 만들고 데이터로 게임을 이해하고 싶습니다.</p><p class="purpose">나를 처음 만나는 동료에게, 저의 관심사와 문제 해결 경험, 앞으로의 목표를 소개합니다.</p></div><aside class="note"><span>조용하지만, 관심은 넓게</span><strong>이런<br>사람이에요</strong><p>내성적인 편이며, ISTP 또는 ISFP 성향에 가깝다고 느낍니다. 좋아하는 분야의 정보를 미리 찾아보는 것을 즐깁니다.</p><div class="tags"><span>게임</span><span>정보 탐색</span><span>AI</span></div></aside></section>
 <section id="stories" aria-labelledby="stories-title"><div class="section-head"><h2 id="stories-title">이런 순간에, 저다워요</h2><p>좋아하는 것 · 직접 해결한 경험 · 만들고 싶은 것</p></div><div class="grid">
@@ -12,5 +12,19 @@
 <article><span class="category">관심 분야</span><h3>AI로 게임을 만들고 싶어요</h3><p class="story-copy">AI를 활용해 게임 프로그램을 만드는 일에 관심이 있습니다. 좋아하는 게임을 직접 만드는 경험으로 이어가고 싶습니다.</p><p class="evidence">관심 방향 · AI를 활용한 게임 프로그램 제작</p><button aria-expanded="false" aria-controls="proof-3" data-open-label="목표 더 보기" data-close-label="목표 접기">목표 더 보기 <span aria-hidden="true">＋</span></button><div id="proof-3" hidden><p>최종 목표는 게임 업계에서 데이터 분석과 관련된 일을 하는 것입니다. AI 게임 개발에 대한 관심과 데이터 분석 공부를 이어가고 싶습니다.</p></div></article>
 </div></section>
 <section id="goals" class="boundary" aria-labelledby="goals-title"><div><p class="eyebrow">앞으로의 목표</p><h2 id="goals-title">좋아하는 게임을, 데이터로.</h2><p>게임 업계의 데이터 분석 관련 직무로 입사하는 것이 최종 목표입니다.<br>그 목표를 향해 관련 자격증 취득을 준비하고자 합니다.</p></div><div><h3>취득하고 싶은 자격증</h3><ul><li>ADsP · 데이터분석 준전문가</li><li>SQLD · SQL 개발자</li><li>정보처리산업기사</li></ul><p class="goal-note">현재 보유 자격이 아닌, 앞으로의 취득 목표입니다.</p></div></section>
+<section id="private" aria-labelledby="private-title">
+<p class="eyebrow">패스키 인증</p><h2 id="private-title">비공개 영역</h2>
+<div id="locked">
+<p>실습 계정의 가상 자료입니다. 자료를 보려면 패스키로 로그인하세요.</p>
+<div class="private-controls"><button id="login" type="button">패스키로 로그인</button></div>
+<div class="private-controls"><label for="first-name">첫 패스키 이름</label><input id="first-name" maxlength="48" autocomplete="off" value="기본 패스키"><button id="create" type="button">실습 계정 만들기</button></div>
+</div>
+<div id="unlocked" hidden>
+<div id="notes"></div><h3>등록한 패스키</h3><ul id="keys"></ul>
+<p>마지막 패스키는 삭제할 수 없습니다. 등록한 패스키를 모두 잃으면 다시 로그인할 수 없습니다.</p>
+<div class="private-controls"><label for="extra-name">추가 패스키 이름</label><input id="extra-name" maxlength="48" autocomplete="off" value="예비 패스키"><button id="add" type="button">패스키 추가</button><button id="logout" type="button">로그아웃</button></div>
+</div>
+<p role="status" aria-live="polite"></p>
+</section>
 </main><footer><p>박동희의 소개 노트 · 게임, AI 그리고 데이터</p><a href="#main">처음으로</a></footer>
 </body></html>
